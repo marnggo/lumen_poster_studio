@@ -43,3 +43,15 @@ next-env.d.ts
 # local tooling
 .playwright-mcp/
 .claude/
+
+# local dotfiles/folders (keep the ones the repo needs)
+.*
+!.gitignore
+!.gitattributes
+
+# generated / machine-specific
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.env*
+Thumbs.db
