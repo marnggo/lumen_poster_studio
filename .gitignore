@@ -48,6 +48,7 @@ next-env.d.ts
 .*
 !.gitignore
 !.gitattributes
+!.github/
 
 # generated / machine-specific
 *.tsbuildinfo

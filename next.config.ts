@@ -1,10 +1,17 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // GitHub Pages build (see .github/workflows/pages.yml)
+  ...(process.env.GITHUB_PAGES && {
+    output: "export" as const,
+    basePath: process.env.BASE_PATH,
+    trailingSlash: true,
+    images: { unoptimized: true },
+  }),
   /* config options here */
   devIndicators: false,
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: !process.env.GITHUB_PAGES,
+  partialPrefetching: !process.env.GITHUB_PAGES,
   turbopack: {
     rules: {
       "*.css": {
