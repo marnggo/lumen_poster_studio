@@ -42,7 +42,7 @@ export function StudioHeader({ note, onCopy }: { note: string | null; onCopy: ()
           <Link2 size={16} />
         </CircleButton>
         {/* shortcut: placeholder link, swap in the real URL when the site is live */}
-        <a href="#" className={pill}>Website</a>
+        <a href="https://marn.works/" target="_blank" rel="noopener noreferrer" className={pill}>Website</a>
         <a href="https://github.com/marnggo" target="_blank" rel="noopener noreferrer" className={pill}>GitHub</a>
       </nav>
     </header>
