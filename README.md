@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lumen Poster Studio
 
-## Getting Started
+Posters made of light. Pick a style, bend the colors, nudge a few sliders, and watch a GPU shader paint a living poster in real time. Once the frame feels right, export a crisp 4K PNG or a seamless six-second loop.
 
-First, run the development server:
+<p align="center">
+  <img src="public/styles/flow.webp" alt="Flow style poster" width="32%">
+  <img src="public/styles/chrome.webp" alt="Chrome style poster" width="32%">
+  <img src="public/styles/ripple.webp" alt="Ripple style poster" width="32%">
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Eight styles, eight moods
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Soft and liquid, sharp and metallic, grainy and printed. Every style runs as a separate shader, rendered live in the browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| | | | |
+|:--:|:--:|:--:|:--:|
+| <img src="public/styles/cells.webp" width="180" alt="Cells"><br>**Cells** | <img src="public/styles/chrome.webp" width="180" alt="Chrome"><br>**Chrome** | <img src="public/styles/contour.webp" width="180" alt="Contour"><br>**Contour** | <img src="public/styles/flow.webp" width="180" alt="Flow"><br>**Flow** |
+| <img src="public/styles/grain.webp" width="180" alt="Grain"><br>**Grain** | <img src="public/styles/halftone.webp" width="180" alt="Halftone"><br>**Halftone** | <img src="public/styles/ripple.webp" width="180" alt="Ripple"><br>**Ripple** | <img src="public/styles/truchet.webp" width="180" alt="Truchet"><br>**Truchet** |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Why the studio is fun
 
-## Learn More
+**Live everything.** No render button, no waiting. Drag a value and the poster answers on the next frame.
 
-To learn more about Next.js, take a look at the following resources:
+**Color with a point of view.** Curated palettes, a custom accent picker, and typography set right on top of the artwork.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Surprise and remix.** Not sure where to start? Hit surprise for a random poster, or remix the current one for a close cousin.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Shareable by link.** The whole poster lives in the URL, so sending a link sends the exact design.
 
-## Deploy on Vercel
+**Export that holds up.** Stills come out at 4K. Motion comes out as a six-second loop with no visible seam, ready for a wallpaper, a story, or a screen in the corner of a room.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Built with
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js, React, TypeScript, Tailwind CSS, and hand-written WebGL fragment shaders.
+
+## License
+
+All rights reserved. Read [LICENSE](LICENSE) for the terms.
