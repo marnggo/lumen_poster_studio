@@ -95,7 +95,7 @@ export function StyleTile({ state, setStyle, set, className }: { state: PosterSt
                 className={cn('relative block aspect-[104/66] overflow-hidden rounded-[18px] outline-2 outline-offset-2 transition-[outline-color]', on ? 'outline outline-frost' : 'outline-transparent group-hover:outline group-hover:outline-white/25')}
                 style={{ background: EMBER }}
               >
-                <Image src={`/styles/${SLUGS[i]}.webp`} alt="" fill sizes="110px" className="object-cover mix-blend-luminosity" />
+                <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH}/styles/${SLUGS[i]}.webp`} alt="" fill sizes="110px" className="object-cover mix-blend-luminosity" />
               </span>
               <span className={cn('mt-1.5 block truncate text-[13px]', on ? 'font-medium text-frost' : 'text-dim')}>{sentence(name)}</span>
             </button>

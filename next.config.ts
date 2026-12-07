@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
   }),
   /* config options here */
   devIndicators: false,
+  // next/image does not add basePath to src, so public/ paths read it from here.
+  env: { NEXT_PUBLIC_BASE_PATH: process.env.GITHUB_PAGES ? (process.env.BASE_PATH ?? "") : "" },
   cacheComponents: !process.env.GITHUB_PAGES,
   partialPrefetching: !process.env.GITHUB_PAGES,
   turbopack: {
