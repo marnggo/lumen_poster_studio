@@ -23,4 +23,4 @@ Next.js, React, TypeScript, Tailwind CSS, and hand-written WebGL fragment shader
 
 ## License
 
-Released under the [MIT License](LICENSE).
+All rights reserved. See [LICENSE](LICENSE).
